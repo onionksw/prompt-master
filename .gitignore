@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local screenshots (dev artifacts)
+screenshot-*.png
+public/screenshot-*.png
+public/ss-*.png
